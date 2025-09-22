@@ -3,154 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sugumar - Appliance Repair Expert</title>
+    <title>Sugumar - Professional Appliance Repairs</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" rel="stylesheet">
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <h1 class="nav-brand">Sugumar Repairs</h1>
-            <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#" id="adminBtn">Admin</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Professional Appliance Repair Services</h1>
-            <h2>Hi, I'm Sugumar</h2>
-            <p>Expert in AC, Washing Machine & Refrigerator Repairs</p>
-            <div class="hero-buttons">
-                <a href="https://wa.me/919841122806" class="btn-primary" target="_blank">
-                    <i class="fab fa-whatsapp"></i> WhatsApp: 9841122806
-                </a>
-                <a href="#contact" class="btn-secondary">Get Quote</a>
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-brand">Sugumar Repairs</a>
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#" id="adminBtn" class="nav-link admin-link">Admin</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title">Expert Repairs for AC, Fridge & Washing Machine</h1>
+                <p class="hero-subtitle">Fast, Reliable, and Professional Service by Sugumar</p>
+                <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <h2 class="section-title">Our Services</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <i class="fas fa-snowflake"></i>
-                    <h3>Air Conditioner Repair</h3>
-                    <p>Complete AC repair, maintenance, gas filling, and installation services</p>
-                </div>
-                <div class="service-card">
-                    <i class="fas fa-tshirt"></i>
-                    <h3>Washing Machine Repair</h3>
-                    <p>All brands washing machine repair, motor replacement, and maintenance</p>
-                </div>
-                <div class="service-card">
-                    <i class="fas fa-thermometer-empty"></i>
-                    <h3>Refrigerator Repair</h3>
-                    <p>Fridge repair, cooling issues, compressor problems, and thermostat repair</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="gallery">
-        <div class="container">
-            <h2 class="section-title">Before & After Gallery</h2>
-            <div class="gallery-grid" id="galleryGrid">
-                <!-- Images will be loaded dynamically -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Contact Us</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>Phone</h3>
-                            <a href="tel:9841122806">9841122806</a>
-                        </div>
+        <!-- Services Section -->
+        <section id="services" class="section section-light">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">We provide complete repair and maintenance for all major home appliances.</p>
+                <div class="services-grid">
+                    <div class="service-card animated-item">
+                        <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+                        <h3 class="service-title">Air Conditioner</h3>
+                        <p>Full-service repair, gas refilling, and new unit installation.</p>
                     </div>
-                    <div class="contact-item">
-                        <i class="fab fa-whatsapp"></i>
-                        <div>
-                            <h3>WhatsApp</h3>
-                            <a href="https://wa.me/919841122806" target="_blank">9841122806</a>
-                        </div>
+                    <div class="service-card animated-item">
+                        <div class="service-icon"><i class="fas fa-soap"></i></div>
+                        <h3 class="service-title">Washing Machine</h3>
+                        <p>Expert repair for all brands, including motor and drum issues.</p>
                     </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email</h3>
-                            <span>sugumar.repairs@gmail.com</span>
-                        </div>
+                    <div class="service-card animated-item">
+                        <div class="service-icon"><i class="fas fa-ice-cream"></i></div>
+                        <h3 class="service-title">Refrigerator</h3>
+                        <p>Cooling system diagnostics, compressor repair, and maintenance.</p>
                     </div>
                 </div>
-                <form class="contact-form" id="contactForm" action="https://formspree.io/f/movkavby" method="POST">
-                    <h3>Send us a message</h3>
-                    <input type="text" placeholder="Your Name" required id="customerName">
-                    <input type="email" placeholder="Your Email" required id="customerEmail">
-                    <input type="tel" placeholder="Your Mobile Number" required id="customerMobile">
-                    <textarea placeholder="Your Address" required id="customerAddress"></textarea>
-                    <button type="button" id="getLocationBtn">Share Location</button>
-                    <select required id="productType">
-                        <option value="">Select Product Type</option>
-                        <option value="Air Conditioner">Air Conditioner</option>
-                        <option value="Washing Machine">Washing Machine</option>
-                        <option value="Refrigerator">Refrigerator</option>
-                    </select>
-                    <textarea placeholder="Describe the problem and your location" required id="problemDescription"></textarea>
-                    <button type="submit">Send Message</button>
-                </form>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section section-dark">
+            <div class="container">
+                <h2 class="section-title">Our Work</h2>
+                <p class="section-subtitle">See the quality of our work with these before and after examples.</p>
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-light">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to fix your appliance? Send a message or call now.</p>
+                <div class="contact-content">
+                    <div class="contact-info animated-item">
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:9841122806">9841122806</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/919841122806" target="_blank">9841122806</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:ksuguamarnithya22@gmail.com">ksuguamarnithya22@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form id="contactForm" class="contact-form animated-item" action="https://formspree.io/f/movkavby" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <input type="tel" name="mobile" placeholder="Your Mobile Number" required>
+                        <select name="product" required>
+                            <option value="" disabled selected>Select Product Type</option>
+                            <option value="Air Conditioner">Air Conditioner</option>
+                            <option value="Washing Machine">Washing Machine</option>
+                            <option value="Refrigerator">Refrigerator</option>
+                        </select>
+                        <textarea name="address" placeholder="Your Full Address" required></textarea>
+                        <textarea name="problem" placeholder="Describe the issue with your appliance..." required></textarea>
+                        <div class="form-buttons">
+                            <button type="button" id="getLocationBtn" class="btn btn-secondary">Share Location</button>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Counters Section -->
+    <section id="counters" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Our Achievements</h2>
+            <p class="section-subtitle">Years of dedicated service and satisfied customers.</p>
+            <div class="counters-grid">
+                <div class="counter-item animated-item">
+                    <div class="counter-number" data-target="15">20+</div>
+                    <p class="counter-label">Years Experience</p>
+                </div>
+                <div class="counter-item animated-item">
+                    <div class="counter-number" data-target="100">100+</div>
+                    <p class="counter-label">Projects Completed</p>
+                </div>
+                <div class="counter-item animated-item">
+                    <div class="counter-number" data-target="100">100+</div>
+                    <p class="counter-label">Happy Customers</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Admin Panel Modal -->
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" class="btn back-to-top-btn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sugumar Repairs. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Admin Modal -->
     <div id="adminModal" class="modal">
-        <div class="modal-content">
+        <div class="modal-content admin-modal-content">
             <span class="close" id="closeModal">&times;</span>
             <div id="loginForm">
                 <h2>Admin Login</h2>
-                <input type="text" placeholder="Username" id="adminUsername">
-                <input type="password" placeholder="Password" id="adminPassword">
-                <button id="adminLoginBtn">Login</button>
+                <input type="text" id="adminUsername" placeholder="Username">
+                <input type="password" id="adminPassword" placeholder="Password">
+                <button id="adminLoginBtn" class="btn btn-primary">Login</button>
             </div>
             <div id="adminPanel" style="display: none;">
-                <h2>Upload Images</h2>
-                <div class="upload-section">
-                    <label for="imageUploadBefore">Before Image:</label>
-                    <input type="file" id="imageUploadBefore" accept="image/*">
-                    <label for="imageUploadAfter">After Image:</label>
-                    <input type="file" id="imageUploadAfter" accept="image/*">
-                    <input type="text" placeholder="Image description (e.g., AC repair)" id="imageDescription">
-                    <button id="uploadImagesBtn">Upload Image Pair</button>
+                <div class="admin-panel-grid">
+                    <div class="admin-upload-section">
+                        <h2>Upload New Images</h2>
+                        <div class="upload-form-group">
+                            <label for="imageUploadBefore">Before Image:</label>
+                            <input type="file" id="imageUploadBefore" accept="image/*">
+                            <div class="image-preview" id="previewBefore"></div>
+                        </div>
+                        <div class="upload-form-group">
+                            <label for="imageUploadAfter">After Image:</label>
+                            <input type="file" id="imageUploadAfter" accept="image/*">
+                            <div class="image-preview" id="previewAfter"></div>
+                        </div>
+                        <input type="text" id="imageDescription" placeholder="Image description (e.g., AC repair)">
+                        <button id="uploadImagesBtn" class="btn btn-primary">Upload Image Pair</button>
+                        <div class="upload-feedback" id="uploadFeedback"></div>
+                    </div>
+                    <div class="admin-gallery-section">
+                        <h2>Existing Images</h2>
+                        <div class="admin-gallery" id="adminGallery"></div>
+                    </div>
                 </div>
-                <div class="admin-gallery" id="adminGallery">
-                    <!-- Admin can see and manage images here -->
-                </div>
-                <button id="adminLogoutBtn">Logout</button>
+                <button id="adminLogoutBtn" class="btn btn-danger">Logout</button>
             </div>
         </div>
     </div>
 
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Sugumar Repairs. All rights reserved.</p>
-        </div>
-    </footer>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919841122806" class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
     <script src="script.js"></script>
 </body>
